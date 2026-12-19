@@ -9,6 +9,15 @@ Buddy is the same dog from the earlier Dog Care game: same golden-brown
 coat, floppy ears, patch over one eye, and a tail that never stops
 wagging. Only the game around him changed.
 
+## Why this project matters
+
+- It demonstrates the core idea behind modern robotics reinforcement learning: an agent learns the value of actions from rewards, although real robots usually replace the Q-table with neural networks for continuous sensors and movement.
+- Buddy first learns safely in simulation, just as robots can practise in physics simulators such as MuJoCo or NVIDIA Isaac Lab before running on real hardware.
+- Its reward shaping is easy to inspect: +5 for moving closer to the bone, -5 for moving away, and -10 for hitting an obstacle.
+- Similar reward design helps teach robotic arms to grasp objects and legged robots to move efficiently while avoiding collisions.
+- Offline methods such as Conservative Q-Learning (CQL) extend the same idea by learning from recorded data while discouraging risky, untried actions.
+- This small, transparent demo makes exploration, exploitation, rewards, and the learned policy visible before those ideas are scaled to real robots.
+
 ## How Q-Learning works here
 
 - **Agent:** Buddy. **Environment:** a 7x7 garden grid with trees and
